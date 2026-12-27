@@ -1,0 +1,30 @@
+{
+    "name": "Bento.Runtime",
+    "rootNamespace": "Bento.Runtime",
+    "references": [
+        "Bento.Core",
+        "Bento.Solver",
+        "Bento.Persistence",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "PrimeTween.Runtime",
+        "UniTask",
+        "UniTask.TextMeshPro",
+        "Gilzoide.SafeAreaLayout",
+        "Gilzoide.RoundedCorners",
+        "CandyCoded.HapticFeedback",
+        "TriInspector",
+        "Unity.Purchasing",
+        "Unity.Purchasing.Stores",
+        "Unity.Purchasing.Security"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

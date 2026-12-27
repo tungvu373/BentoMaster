@@ -1,0 +1,260 @@
+﻿{
+  "schemaVersion": 1,
+  "levelId": "CH3_05",
+  "chapterId": "ch3_bamboo",
+  "orderInChapter": 5,
+  "title": "Bamboo #5",
+  "width": 6,
+  "height": 6,
+  "blockedCells": [
+    [
+      1,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      1,
+      4
+    ]
+  ],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 35001,
+  "difficultyScore": 82,
+  "solutionCountCapped": 1,
+  "pieces": [
+    {
+      "pieceId": 1,
+      "skin": "Cucumber",
+      "initialTrayRotation": 0,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 2,
+      "skin": "Seaweed",
+      "initialTrayRotation": 0,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 3,
+      "skin": "Mochi",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 4,
+      "skin": "Salmon",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "pieceId": 5,
+      "skin": "Edamame",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "pieceId": 6,
+      "skin": "Tamago",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "witness": [
+    {
+      "pieceId": 1,
+      "origin": [
+        3,
+        4
+      ],
+      "rotation": 1
+    },
+    {
+      "pieceId": 2,
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 3,
+      "origin": [
+        3,
+        1
+      ],
+      "rotation": 3
+    },
+    {
+      "pieceId": 4,
+      "origin": [
+        2,
+        0
+      ],
+      "rotation": 3
+    },
+    {
+      "pieceId": 5,
+      "origin": [
+        1,
+        2
+      ],
+      "rotation": 2
+    },
+    {
+      "pieceId": 6,
+      "origin": [
+        0,
+        3
+      ],
+      "rotation": 0
+    }
+  ]
+}

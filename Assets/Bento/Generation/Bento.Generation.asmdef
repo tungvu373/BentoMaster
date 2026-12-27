@@ -1,0 +1,16 @@
+{
+    "name": "Bento.Generation",
+    "rootNamespace": "Bento.Generation",
+    "references": [
+        "Bento.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

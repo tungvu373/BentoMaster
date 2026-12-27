@@ -1,0 +1,200 @@
+﻿{
+  "schemaVersion": 1,
+  "levelId": "CH2_01",
+  "chapterId": "ch2_sakura",
+  "orderInChapter": 1,
+  "title": "Sakura #1",
+  "width": 5,
+  "height": 5,
+  "blockedCells": [
+    [
+      0,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 21001,
+  "difficultyScore": 65,
+  "solutionCountCapped": 2,
+  "pieces": [
+    {
+      "pieceId": 1,
+      "skin": "Seaweed",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 2,
+      "skin": "Carrot",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 3,
+      "skin": "Edamame",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 4,
+      "skin": "Salmon",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 5,
+      "skin": "Tamago",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "witness": [
+    {
+      "pieceId": 1,
+      "origin": [
+        2,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 2,
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 2
+    },
+    {
+      "pieceId": 3,
+      "origin": [
+        0,
+        3
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 4,
+      "origin": [
+        3,
+        3
+      ],
+      "rotation": 3
+    },
+    {
+      "pieceId": 5,
+      "origin": [
+        2,
+        2
+      ],
+      "rotation": 0
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+﻿{
+  "schemaVersion": 1,
+  "levelId": "CH1_05",
+  "chapterId": "ch1_hinoki",
+  "orderInChapter": 5,
+  "title": "Hinoki #5",
+  "width": 5,
+  "height": 4,
+  "blockedCells": [
+    [
+      0,
+      3
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 15001,
+  "difficultyScore": 46,
+  "solutionCountCapped": 2,
+  "pieces": [
+    {
+      "pieceId": 1,
+      "skin": "Rice",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 2,
+      "skin": "Mochi",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 3,
+      "skin": "Cucumber",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 4,
+      "skin": "Edamame",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "witness": [
+    {
+      "pieceId": 1,
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 1
+    },
+    {
+      "pieceId": 2,
+      "origin": [
+        3,
+        0
+      ],
+      "rotation": 2
+    },
+    {
+      "pieceId": 3,
+      "origin": [
+        1,
+        1
+      ],
+      "rotation": 3
+    },
+    {
+      "pieceId": 4,
+      "origin": [
+        2,
+        1
+      ],
+      "rotation": 1
+    }
+  ]
+}

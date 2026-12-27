@@ -1,0 +1,284 @@
+﻿{
+  "schemaVersion": 1,
+  "levelId": "CH4_03",
+  "chapterId": "ch4_lacquer",
+  "orderInChapter": 3,
+  "title": "Master #3",
+  "width": 7,
+  "height": 6,
+  "blockedCells": [
+    [
+      0,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 43001,
+  "difficultyScore": 82,
+  "solutionCountCapped": 1,
+  "pieces": [
+    {
+      "pieceId": 1,
+      "skin": "Edamame",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "pieceId": 2,
+      "skin": "Seaweed",
+      "initialTrayRotation": 3,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 3,
+      "skin": "Salmon",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 4,
+      "skin": "Mochi",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 5,
+      "skin": "Cucumber",
+      "initialTrayRotation": 3,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "pieceId": 6,
+      "skin": "Rice",
+      "initialTrayRotation": 3,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    }
+  ],
+  "witness": [
+    {
+      "pieceId": 1,
+      "origin": [
+        5,
+        0
+      ],
+      "rotation": 2
+    },
+    {
+      "pieceId": 2,
+      "origin": [
+        2,
+        4
+      ],
+      "rotation": 2
+    },
+    {
+      "pieceId": 3,
+      "origin": [
+        2,
+        3
+      ],
+      "rotation": 2
+    },
+    {
+      "pieceId": 4,
+      "origin": [
+        2,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 5,
+      "origin": [
+        0,
+        1
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 6,
+      "origin": [
+        1,
+        0
+      ],
+      "rotation": 1
+    }
+  ]
+}

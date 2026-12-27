@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "levelId": "fix_01_rect_3x2",
+  "chapterId": "fixtures",
+  "orderInChapter": 1,
+  "title": "Fixture 3x2 Rect",
+  "width": 3,
+  "height": 2,
+  "blockedCells": [],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 101,
+  "difficultyScore": 10,
+  "solutionCountCapped": 2,
+  "pieces": [
+    { "pieceId": 1, "skin": "Rice", "initialTrayRotation": 0, "isLocked": false, "cells": [[0,0],[1,0],[2,0],[0,1]] },
+    { "pieceId": 2, "skin": "Salmon", "initialTrayRotation": 0, "isLocked": false, "cells": [[0,0],[1,0]] }
+  ],
+  "witness": [
+    { "pieceId": 1, "origin": [0,0], "rotation": 0 },
+    { "pieceId": 2, "origin": [1,1], "rotation": 0 }
+  ]
+}

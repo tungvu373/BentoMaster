@@ -1,0 +1,11 @@
+﻿LevelId,ChapterId,Size,UsableCells,Pieces,Status,SolutionsFound,AlgX_Ms,DLX_Ms,AlgX_Nodes,DLX_Nodes,DifficultyScore,Tier,WitnessValid,SolversAgree
+TUT_01,ch0_tutorial,3x2,6,2,Multiple,2,7.124,0.852,5,5,26,Tutorial,True,True
+TUT_02,ch0_tutorial,3x3,9,3,Multiple,2,0.029,0.015,6,6,41,Tutorial,True,True
+TUT_03,ch0_tutorial,4x3,12,3,Multiple,2,0.272,0.035,13,13,43,Tutorial,True,True
+TUT_04,ch0_tutorial,4x4,14,4,Multiple,2,0.348,0.034,13,13,50,Tutorial,True,True
+TUT_05,ch0_tutorial,4x4,12,3,Multiple,2,0.021,0.016,9,8,41,Tutorial,True,True
+CH1_01,ch1_hinoki,4x4,16,4,Multiple,2,0.047,0.032,15,15,60,Hard,True,True
+CH1_02,ch1_hinoki,4x5,19,5,Multiple,2,0.059,0.044,17,17,68,Hard,True,True
+CH2_01,ch2_sakura,5x5,24,5,Multiple,2,0.111,0.092,47,47,78,Master,True,True
+CH3_01,ch3_bamboo,6x6,32,7,Unique,1,0.232,0.168,76,76,100,Master,True,True
+CH4_01,ch4_lacquer,7x6,36,6,Unique,1,0.146,0.112,17,17,89,Master,True,True

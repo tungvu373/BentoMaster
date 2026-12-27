@@ -1,0 +1,1289 @@
+fileFormatVersion: 2
+guid: ce78dad9bffaaec479330c8045bea029
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5313083340688741128
+    second: icon_rotate_0
+  - first:
+      213: 2800597982028864269
+    second: icon_rotate_1
+  - first:
+      213: 1216987023085787226
+    second: icon_rotate_2
+  - first:
+      213: -1599687264267219114
+    second: icon_rotate_3
+  - first:
+      213: -2169434473905118953
+    second: icon_rotate_4
+  - first:
+      213: 7354781955041549934
+    second: icon_rotate_5
+  - first:
+      213: 3281631416320896748
+    second: icon_rotate_6
+  - first:
+      213: -8687102244398029155
+    second: icon_rotate_7
+  - first:
+      213: -8638133507582347866
+    second: icon_rotate_8
+  - first:
+      213: 2938204438150495554
+    second: icon_rotate_9
+  - first:
+      213: -4563646885722879724
+    second: icon_rotate_10
+  - first:
+      213: 6815387133695525351
+    second: icon_rotate_11
+  - first:
+      213: -6441844536196437775
+    second: icon_rotate_12
+  - first:
+      213: 5259045114924434224
+    second: icon_rotate_13
+  - first:
+      213: 1588584931843646775
+    second: icon_rotate_14
+  - first:
+      213: 6976113514733244449
+    second: icon_rotate_15
+  - first:
+      213: 6426977313111410432
+    second: icon_rotate_16
+  - first:
+      213: -3712291351338136812
+    second: icon_rotate_17
+  - first:
+      213: -8184966012959142157
+    second: icon_rotate_18
+  - first:
+      213: -2318099402566592628
+    second: icon_rotate_19
+  - first:
+      213: -5044307327912680785
+    second: icon_rotate_20
+  - first:
+      213: 1831762769459529464
+    second: icon_rotate_21
+  - first:
+      213: 6837061700233779606
+    second: icon_rotate_22
+  - first:
+      213: -1930069668270629364
+    second: icon_rotate_23
+  - first:
+      213: 7473607956373570448
+    second: icon_rotate_24
+  - first:
+      213: -4425891360242177359
+    second: icon_rotate_25
+  - first:
+      213: -3366835602035329005
+    second: icon_rotate_26
+  - first:
+      213: 9015730330415347256
+    second: icon_rotate_27
+  - first:
+      213: 5035576996786363126
+    second: icon_rotate_28
+  - first:
+      213: -8544814853019096602
+    second: icon_rotate_29
+  - first:
+      213: 5315187844491854842
+    second: icon_rotate_30
+  - first:
+      213: -8030203486743406564
+    second: icon_rotate_31
+  - first:
+      213: 643097399129751133
+    second: icon_rotate_32
+  - first:
+      213: -8541502138525937506
+    second: icon_rotate_33
+  - first:
+      213: 4210016734485668636
+    second: icon_rotate_34
+  - first:
+      213: -5921890509467112677
+    second: icon_rotate_35
+  - first:
+      213: 990761527527956579
+    second: icon_rotate_36
+  - first:
+      213: -3438077819264892105
+    second: icon_rotate_37
+  - first:
+      213: 5367102380782371764
+    second: icon_rotate_38
+  - first:
+      213: 8406484103585472095
+    second: icon_rotate_39
+  - first:
+      213: 5478859779622419668
+    second: icon_rotate_40
+  - first:
+      213: -5801650012669754904
+    second: icon_rotate_41
+  - first:
+      213: 2384870762307275639
+    second: icon_rotate_42
+  - first:
+      213: 506932454238918149
+    second: icon_rotate_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 4
+    mipBias: -0.5
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: icon_rotate_0
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 430
+        width: 69
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fca3300ad22446b0800000000000000
+      internalID: -5313083340688741128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 458
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b9185c609bdd620800000000000000
+      internalID: 2800597982028864269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_2
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 437
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58d947ef3b93e010800000000000000
+      internalID: 1216987023085787226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_3
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 441
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fc2ad98e4ccc9e0800000000000000
+      internalID: -1599687264267219114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_4
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 447
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711266317de94e1e0800000000000000
+      internalID: -2169434473905118953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 429
+        width: 46
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e54b6883f611660800000000000000
+      internalID: 7354781955041549934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_6
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 429
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceea195e262ba8d20800000000000000
+      internalID: 3281631416320896748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_7
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 422
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d962823f886317780800000000000000
+      internalID: -8687102244398029155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_8
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 422
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5b726775f2f1880800000000000000
+      internalID: -8638133507582347866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_9
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 429
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dbf658e5996c820800000000000000
+      internalID: 2938204438150495554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_10
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 440
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4198b20365baaa0c0800000000000000
+      internalID: -4563646885722879724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12
+        width: 506
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e180b61d7e159e50800000000000000
+      internalID: 6815387133695525351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_12
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 424
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f868b15688f996a0800000000000000
+      internalID: -6441844536196437775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_13
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 429
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03303dc1ba1ebf840800000000000000
+      internalID: 5259045114924434224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_14
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 423
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735241e2499cb0610800000000000000
+      internalID: 1588584931843646775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_15
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 428
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1201a76d74220d060800000000000000
+      internalID: 6976113514733244449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_16
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 409
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007008f80d5313950800000000000000
+      internalID: 6426977313111410432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_17
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 423
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b4cbc3faa4b7cc0800000000000000
+      internalID: -3712291351338136812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_18
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 417
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fecceae6c8296e80800000000000000
+      internalID: -8184966012959142157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_19
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 409
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8719fb00e474dfd0800000000000000
+      internalID: -2318099402566592628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_20
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 416
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa26ddd06350ff9b0800000000000000
+      internalID: -5044307327912680785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_21
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 416
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6cb62a88abb6910800000000000000
+      internalID: 1831762769459529464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_22
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 405
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699dcdd546f12ee50800000000000000
+      internalID: 6837061700233779606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_23
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 405
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e19f6dcd30735e0800000000000000
+      internalID: -1930069668270629364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_24
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 371
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0930e26e6d697b760800000000000000
+      internalID: 7473607956373570448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_25
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 329
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba6b4ad1431492c0800000000000000
+      internalID: -4425891360242177359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_26
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 317
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318bb83bbd89641d0800000000000000
+      internalID: -3366835602035329005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_27
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 307
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8363f17d7fe4e1d70800000000000000
+      internalID: 9015730330415347256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_28
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 301
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa54945996f1e540800000000000000
+      internalID: 5035576996786363126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_29
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 291
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9a05ed928ba6980800000000000000
+      internalID: -8544814853019096602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_30
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 299
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af34969fe2753c940800000000000000
+      internalID: 5315187844491854842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_31
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 278
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c185e82897cfe8090800000000000000
+      internalID: -8030203486743406564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_32
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 252
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e3b1f5dadbce800800000000000000
+      internalID: 643097399129751133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_33
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 215
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e901ce05f0d767980800000000000000
+      internalID: -8541502138525937506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_34
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 90
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13e7751aebfc6a30800000000000000
+      internalID: 4210016734485668636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_35
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 80
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ba47805f731dda0800000000000000
+      internalID: -5921890509467112677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_36
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 80
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3606d692c54efbd00800000000000000
+      internalID: 990761527527956579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_37
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 42
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7330198607e7940d0800000000000000
+      internalID: -3438077819264892105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_38
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 41
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3cfafdd27cb7a40800000000000000
+      internalID: 5367102380782371764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_39
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 19
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e1e24b0c4d9a470800000000000000
+      internalID: 8406484103585472095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_40
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 26
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcb19af0f1d80c40800000000000000
+      internalID: 5478859779622419668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_41
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 28
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1cdab4d066c7fa0800000000000000
+      internalID: -5801650012669754904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 28
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b4a8e9253c81120800000000000000
+      internalID: 2384870762307275639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_rotate_43
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 11
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506170c916cf80700800000000000000
+      internalID: 506932454238918149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      icon_rotate_0: -5313083340688741128
+      icon_rotate_1: 2800597982028864269
+      icon_rotate_10: -4563646885722879724
+      icon_rotate_11: 6815387133695525351
+      icon_rotate_12: -6441844536196437775
+      icon_rotate_13: 5259045114924434224
+      icon_rotate_14: 1588584931843646775
+      icon_rotate_15: 6976113514733244449
+      icon_rotate_16: 6426977313111410432
+      icon_rotate_17: -3712291351338136812
+      icon_rotate_18: -8184966012959142157
+      icon_rotate_19: -2318099402566592628
+      icon_rotate_2: 1216987023085787226
+      icon_rotate_20: -5044307327912680785
+      icon_rotate_21: 1831762769459529464
+      icon_rotate_22: 6837061700233779606
+      icon_rotate_23: -1930069668270629364
+      icon_rotate_24: 7473607956373570448
+      icon_rotate_25: -4425891360242177359
+      icon_rotate_26: -3366835602035329005
+      icon_rotate_27: 9015730330415347256
+      icon_rotate_28: 5035576996786363126
+      icon_rotate_29: -8544814853019096602
+      icon_rotate_3: -1599687264267219114
+      icon_rotate_30: 5315187844491854842
+      icon_rotate_31: -8030203486743406564
+      icon_rotate_32: 643097399129751133
+      icon_rotate_33: -8541502138525937506
+      icon_rotate_34: 4210016734485668636
+      icon_rotate_35: -5921890509467112677
+      icon_rotate_36: 990761527527956579
+      icon_rotate_37: -3438077819264892105
+      icon_rotate_38: 5367102380782371764
+      icon_rotate_39: 8406484103585472095
+      icon_rotate_4: -2169434473905118953
+      icon_rotate_40: 5478859779622419668
+      icon_rotate_41: -5801650012669754904
+      icon_rotate_42: 2384870762307275639
+      icon_rotate_43: 506932454238918149
+      icon_rotate_5: 7354781955041549934
+      icon_rotate_6: 3281631416320896748
+      icon_rotate_7: -8687102244398029155
+      icon_rotate_8: -8638133507582347866
+      icon_rotate_9: 2938204438150495554
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

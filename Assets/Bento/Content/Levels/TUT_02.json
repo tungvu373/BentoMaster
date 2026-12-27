@@ -1,0 +1,103 @@
+﻿{
+  "schemaVersion": 1,
+  "levelId": "TUT_02",
+  "chapterId": "ch0_tutorial",
+  "orderInChapter": 2,
+  "title": "Rotate #2",
+  "width": 3,
+  "height": 3,
+  "blockedCells": [],
+  "isTutorial": true,
+  "tutorialHintText": "Tap a piece in the tray or on the board to rotate 90° (no flipping)!",
+  "seed": 200,
+  "difficultyScore": 14,
+  "solutionCountCapped": 1,
+  "pieces": [
+    {
+      "pieceId": 1,
+      "skin": "Tamago",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 2,
+      "skin": "Cucumber",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 3,
+      "skin": "Carrot",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "witness": [
+    {
+      "pieceId": 1,
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 2,
+      "origin": [
+        0,
+        1
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 3,
+      "origin": [
+        2,
+        1
+      ],
+      "rotation": 0
+    }
+  ]
+}

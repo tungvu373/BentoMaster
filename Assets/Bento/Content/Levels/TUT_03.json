@@ -1,0 +1,115 @@
+﻿{
+  "schemaVersion": 1,
+  "levelId": "TUT_03",
+  "chapterId": "ch0_tutorial",
+  "orderInChapter": 3,
+  "title": "Fit Pieces #3",
+  "width": 4,
+  "height": 3,
+  "blockedCells": [],
+  "isTutorial": true,
+  "tutorialHintText": "Rotate and arrange all 3 food pieces to fill every cell in the tray!",
+  "seed": 300,
+  "difficultyScore": 17,
+  "solutionCountCapped": 1,
+  "pieces": [
+    {
+      "pieceId": 1,
+      "skin": "Mochi",
+      "initialTrayRotation": 0,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 2,
+      "skin": "Salmon",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 3,
+      "skin": "Edamame",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "witness": [
+    {
+      "pieceId": 1,
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 2,
+      "origin": [
+        0,
+        1
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 3,
+      "origin": [
+        2,
+        0
+      ],
+      "rotation": 0
+    }
+  ]
+}

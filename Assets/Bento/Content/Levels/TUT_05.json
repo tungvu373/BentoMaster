@@ -1,0 +1,132 @@
+﻿{
+  "schemaVersion": 1,
+  "levelId": "TUT_05",
+  "chapterId": "ch0_tutorial",
+  "orderInChapter": 5,
+  "title": "L-Shaped Tray #5",
+  "width": 4,
+  "height": 4,
+  "blockedCells": [
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "isTutorial": true,
+  "tutorialHintText": "L-shaped Bento box! Tap Hint or Undo anytime if you need a hand.",
+  "seed": 500,
+  "difficultyScore": 23,
+  "solutionCountCapped": 1,
+  "pieces": [
+    {
+      "pieceId": 1,
+      "skin": "Tamago",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 2,
+      "skin": "Carrot",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 3,
+      "skin": "Mochi",
+      "initialTrayRotation": 0,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "witness": [
+    {
+      "pieceId": 1,
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 2,
+      "origin": [
+        1,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 3,
+      "origin": [
+        0,
+        2
+      ],
+      "rotation": 0
+    }
+  ]
+}

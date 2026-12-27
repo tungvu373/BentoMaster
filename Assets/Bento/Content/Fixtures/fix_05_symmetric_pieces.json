@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "levelId": "fix_05_symmetric_pieces",
+  "chapterId": "fixtures",
+  "orderInChapter": 5,
+  "title": "Fixture Symmetric Identical Pieces",
+  "width": 3,
+  "height": 2,
+  "blockedCells": [],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 105,
+  "difficultyScore": 10,
+  "solutionCountCapped": 1,
+  "pieces": [
+    { "pieceId": 1, "skin": "Rice", "initialTrayRotation": 0, "isLocked": false, "cells": [[0,0],[1,0],[2,0]] },
+    { "pieceId": 2, "skin": "Salmon", "initialTrayRotation": 0, "isLocked": false, "cells": [[0,0],[1,0],[2,0]] }
+  ],
+  "witness": [
+    { "pieceId": 1, "origin": [0,0], "rotation": 0 },
+    { "pieceId": 2, "origin": [0,1], "rotation": 0 }
+  ]
+}

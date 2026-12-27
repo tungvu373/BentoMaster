@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a0c9d0df869d224c9f49d2a3b2792ac, type: 3}
+  m_Name: AdUnitConfig
+  m_EditorClassIdentifier: Bento.Runtime::Bento.Runtime.Monetization.AdUnitConfig
+  UseMockInEditor: 1
+  ForceMockOnDevice: 0
+  MockAdDurationSeconds: 1.2
+  AndroidAppId: ca-app-pub-3940256099942544~3347511713
+  AndroidInterstitialId: ca-app-pub-3940256099942544/1033173712
+  AndroidRewardedId: ca-app-pub-3940256099942544/5224354917
+  MinWinsBeforeInterstitial: 5
+  LevelsPerInterstitial: 3
+  InterstitialCooldownSeconds: 180
+  PrivacyPolicyUrl: https://vuhongcat.github.io/bento-master-privacy.html

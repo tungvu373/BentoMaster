@@ -1,0 +1,147 @@
+﻿{
+  "schemaVersion": 1,
+  "levelId": "CH1_03",
+  "chapterId": "ch1_hinoki",
+  "orderInChapter": 3,
+  "title": "Hinoki #3",
+  "width": 4,
+  "height": 4,
+  "blockedCells": [],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 13001,
+  "difficultyScore": 43,
+  "solutionCountCapped": 2,
+  "pieces": [
+    {
+      "pieceId": 1,
+      "skin": "Tamago",
+      "initialTrayRotation": 0,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 2,
+      "skin": "Salmon",
+      "initialTrayRotation": 3,
+      "isLocked": false,
+      "cells": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 3,
+      "skin": "Carrot",
+      "initialTrayRotation": 3,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 4,
+      "skin": "Edamame",
+      "initialTrayRotation": 3,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "witness": [
+    {
+      "pieceId": 1,
+      "origin": [
+        1,
+        0
+      ],
+      "rotation": 1
+    },
+    {
+      "pieceId": 2,
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 3
+    },
+    {
+      "pieceId": 3,
+      "origin": [
+        1,
+        2
+      ],
+      "rotation": 3
+    },
+    {
+      "pieceId": 4,
+      "origin": [
+        1,
+        1
+      ],
+      "rotation": 1
+    }
+  ]
+}

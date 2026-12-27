@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1755c2e805d42014793ce269f810d5b0, type: 3}
+  m_Name: ShopCatalogConfig
+  m_EditorClassIdentifier: Bento.Runtime::Bento.Runtime.Monetization.ShopCatalogConfig
+  HintCoinCost: 50
+  HintPack3CoinCost: 130
+  MaxDailyHintAds: 5
+  FirstClearBaseCoins: 25
+  ReplayClearBaseCoins: 10
+  StarUpgradeBonusCoins: 10
+  ThemeTrialLevelsCount: 3
+  IapItems:
+  - ProductId: bento_starter_bundle
+    DisplayTitle: Bento Starter Bundle
+    Description: Remove interstitial ads + 10 Hints + 300 Coins
+    FallbackPriceLabel: $1.99
+    Kind: 1
+    GrantCoins: 300
+    GrantHints: 10
+    GrantsRemoveAds: 1
+    IsStarterBundle: 1
+    HighlightBadge: BEST VALUE
+  - ProductId: bento_remove_ads
+    DisplayTitle: Remove Ads
+    Description: Permanently remove interstitial ads while playing
+    FallbackPriceLabel: $2.99
+    Kind: 1
+    GrantCoins: 0
+    GrantHints: 0
+    GrantsRemoveAds: 1
+    IsStarterBundle: 0
+    HighlightBadge: POPULAR
+  - ProductId: bento_hints_5
+    DisplayTitle: 5 Hints Pouch
+    Description: +5 Smart Hints + 50 Coins
+    FallbackPriceLabel: $0.99
+    Kind: 0
+    GrantCoins: 50
+    GrantHints: 5
+    GrantsRemoveAds: 0
+    IsStarterBundle: 0
+    HighlightBadge: 
+  - ProductId: bento_hints_20
+    DisplayTitle: 20 Hints Box
+    Description: +20 Smart Hints + 250 Coins
+    FallbackPriceLabel: $2.99
+    Kind: 0
+    GrantCoins: 250
+    GrantHints: 20
+    GrantsRemoveAds: 0
+    IsStarterBundle: 0
+    HighlightBadge: SAVE

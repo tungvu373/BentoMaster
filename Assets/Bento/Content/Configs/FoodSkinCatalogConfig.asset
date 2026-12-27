@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf3ec401ffc870047ad1fcddf2b4d84f, type: 3}
+  m_Name: FoodSkinCatalogConfig
+  m_EditorClassIdentifier: Bento.Runtime::Bento.Runtime.Rendering.FoodSkinCatalogConfig
+  OutlineMaterial: {fileID: 2100000, guid: 0c06f1a1aac478848bd5a45c02f9f7c7, type: 2}
+  ShadowMaterial: {fileID: 2100000, guid: 66e1736ff2f397843905e094ee4eebce, type: 2}
+  Entries:
+  - SkinId: 0
+    DisplayName: Rice
+    FillMaterial: {fileID: 2100000, guid: 5c87b3a79bd99324abca558529f5c874, type: 2}
+    PreviewTexture: {fileID: 2800000, guid: 1ae5171ee0ac99445a2a856f932ac878, type: 3}
+    FallbackTint: {r: 0.98, g: 0.96, b: 0.9, a: 1}
+  - SkinId: 1
+    DisplayName: Salmon
+    FillMaterial: {fileID: 2100000, guid: 21e849178f22e1f44bab4970df0ed342, type: 2}
+    PreviewTexture: {fileID: 2800000, guid: cbe04587919cbfe44942a1e3898c851e, type: 3}
+    FallbackTint: {r: 0.95, g: 0.52, b: 0.36, a: 1}
+  - SkinId: 2
+    DisplayName: Tamago
+    FillMaterial: {fileID: 2100000, guid: 8bc15cc10da8057429c41a8a5ea072de, type: 2}
+    PreviewTexture: {fileID: 2800000, guid: 9fdcf5457ccfe304a92b8ebd7a1a5ce4, type: 3}
+    FallbackTint: {r: 0.99, g: 0.85, b: 0.32, a: 1}
+  - SkinId: 3
+    DisplayName: Cucumber
+    FillMaterial: {fileID: 2100000, guid: 1ca0a6232c155fb46881bc96329f677a, type: 2}
+    PreviewTexture: {fileID: 2800000, guid: 384a4c349db22cf46a5247c873fde062, type: 3}
+    FallbackTint: {r: 0.45, g: 0.78, b: 0.42, a: 1}
+  - SkinId: 4
+    DisplayName: Edamame
+    FillMaterial: {fileID: 2100000, guid: c34a11d16582bb84aa743c5ac7203ea4, type: 2}
+    PreviewTexture: {fileID: 2800000, guid: d1e19b1b58e4bb04fb72185cc8606012, type: 3}
+    FallbackTint: {r: 0.54, g: 0.82, b: 0.34, a: 1}
+  - SkinId: 5
+    DisplayName: Carrot
+    FillMaterial: {fileID: 2100000, guid: b2a43144a8e8fee42a114cc5523a7bb6, type: 2}
+    PreviewTexture: {fileID: 2800000, guid: 0ebb7f9945d83ae4e934b875df31299e, type: 3}
+    FallbackTint: {r: 0.96, g: 0.56, b: 0.22, a: 1}
+  - SkinId: 6
+    DisplayName: Mochi
+    FillMaterial: {fileID: 2100000, guid: 420d6aed7f12f624a9469df71247144e, type: 2}
+    PreviewTexture: {fileID: 2800000, guid: def6c4083e6f71342b2b6d783cdcca34, type: 3}
+    FallbackTint: {r: 0.98, g: 0.78, b: 0.82, a: 1}
+  - SkinId: 7
+    DisplayName: Seaweed
+    FillMaterial: {fileID: 2100000, guid: 3aeb4b86328e93f449843f19b839219d, type: 2}
+    PreviewTexture: {fileID: 2800000, guid: 2bfabecfa683eb14f803123178970a61, type: 3}
+    FallbackTint: {r: 0.22, g: 0.34, b: 0.24, a: 1}

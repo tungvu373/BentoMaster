@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "levelId": "fix_03_hole_4x4",
+  "chapterId": "fixtures",
+  "orderInChapter": 3,
+  "title": "Fixture 4x4 Holes",
+  "width": 4,
+  "height": 4,
+  "blockedCells": [[1,1],[2,2]],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 103,
+  "difficultyScore": 25,
+  "solutionCountCapped": 1,
+  "pieces": [
+    { "pieceId": 1, "skin": "Rice", "initialTrayRotation": 0, "isLocked": false, "cells": [[0,0],[1,0],[2,0],[0,1]] },
+    { "pieceId": 2, "skin": "Salmon", "initialTrayRotation": 0, "isLocked": false, "cells": [[1,0],[0,1],[1,1]] },
+    { "pieceId": 3, "skin": "Edamame", "initialTrayRotation": 0, "isLocked": false, "cells": [[0,0],[1,0],[0,1],[1,1]] },
+    { "pieceId": 4, "skin": "Mochi", "initialTrayRotation": 0, "isLocked": false, "cells": [[1,0],[0,1],[1,1]] }
+  ],
+  "witness": [
+    { "pieceId": 1, "origin": [0,0], "rotation": 0 },
+    { "pieceId": 2, "origin": [2,0], "rotation": 0 },
+    { "pieceId": 3, "origin": [0,2], "rotation": 0 },
+    { "pieceId": 4, "origin": [2,2], "rotation": 0 }
+  ]
+}

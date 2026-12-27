@@ -1,0 +1,25 @@
+{
+    "name": "Bento.Editor",
+    "rootNamespace": "Bento.Editor",
+    "references": [
+        "Bento.Core",
+        "Bento.Generation",
+        "Bento.Solver",
+        "Bento.Persistence",
+        "Bento.Runtime",
+        "Unity.TextMeshPro",
+        "PrimeTween.Runtime",
+        "UniTask"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

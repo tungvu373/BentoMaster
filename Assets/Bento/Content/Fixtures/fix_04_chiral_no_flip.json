@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "levelId": "fix_04_chiral_no_flip",
+  "chapterId": "fixtures",
+  "orderInChapter": 4,
+  "title": "Fixture Chiral No-Flip",
+  "width": 3,
+  "height": 2,
+  "blockedCells": [[0,1],[2,0]],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 104,
+  "difficultyScore": 12,
+  "solutionCountCapped": 1,
+  "pieces": [
+    { "pieceId": 1, "skin": "Seaweed", "initialTrayRotation": 0, "isLocked": false, "cells": [[0,0],[1,0],[1,1],[2,1]] }
+  ],
+  "witness": [
+    { "pieceId": 1, "origin": [0,0], "rotation": 0 }
+  ]
+}

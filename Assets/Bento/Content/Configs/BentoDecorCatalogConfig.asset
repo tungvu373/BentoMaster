@@ -1,0 +1,259 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16f9a1d48d0707e47ab71f60943ac760, type: 3}
+  m_Name: BentoDecorCatalogConfig
+  m_EditorClassIdentifier: Bento.Runtime::Bento.Runtime.MyBento.BentoDecorCatalogConfig
+  Items:
+  - ItemId: food_onigiri
+    DisplayName: Onigiri
+    Category: 0
+    Sprite: {fileID: 21300000, guid: 4f123eefa40fc5e4d9a0917819dd9245, type: 3}
+    BaseSize: 128
+    UnlockType: 0
+    RequiredCompletedLevels: 0
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: food_salmon_nigiri
+    DisplayName: Salmon Sushi
+    Category: 0
+    Sprite: {fileID: 21300000, guid: 8835b4fbd359f0448a23b8244ee657d2, type: 3}
+    BaseSize: 126
+    UnlockType: 0
+    RequiredCompletedLevels: 0
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: food_tamago
+    DisplayName: Tamago
+    Category: 0
+    Sprite: {fileID: 21300000, guid: ccae845bcbf8bbc4d8a301afd9a1a05c, type: 3}
+    BaseSize: 122
+    UnlockType: 0
+    RequiredCompletedLevels: 0
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: food_ebi_shrimp
+    DisplayName: Ebi Shrimp
+    Category: 0
+    Sprite: {fileID: 21300000, guid: 37cd22923fd19ec46ae67fe9e44c3bec, type: 3}
+    BaseSize: 120
+    UnlockType: 0
+    RequiredCompletedLevels: 0
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: food_maki
+    DisplayName: Maki Roll
+    Category: 0
+    Sprite: {fileID: 21300000, guid: d1524c01344cf9842b6934ea3188c772, type: 3}
+    BaseSize: 102
+    UnlockType: 0
+    RequiredCompletedLevels: 0
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: food_broccoli
+    DisplayName: Broccoli
+    Category: 0
+    Sprite: {fileID: 21300000, guid: ec30b99995faf8c44bbc341c6f2f5040, type: 3}
+    BaseSize: 118
+    UnlockType: 0
+    RequiredCompletedLevels: 0
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: food_tomato
+    DisplayName: Cherry Tomato
+    Category: 0
+    Sprite: {fileID: 21300000, guid: d7418f0b3334ec24cbe4f7b6357f942b, type: 3}
+    BaseSize: 92
+    UnlockType: 1
+    RequiredCompletedLevels: 3
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: food_naruto
+    DisplayName: Narutomaki
+    Category: 0
+    Sprite: {fileID: 21300000, guid: 75a2077ece4e9be4794a821f2d34b43d, type: 3}
+    BaseSize: 100
+    UnlockType: 1
+    RequiredCompletedLevels: 6
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: food_ikura
+    DisplayName: Ikura Gunkan
+    Category: 0
+    Sprite: {fileID: 21300000, guid: dbc19117bf70d02418e429f62153ee15, type: 3}
+    BaseSize: 108
+    UnlockType: 2
+    RequiredCompletedLevels: 0
+    CoinPrice: 80
+    AllowRimPlacement: 0
+  - ItemId: food_tako_sausage
+    DisplayName: Tako Sausage
+    Category: 0
+    Sprite: {fileID: 21300000, guid: ceea01f274d925d46a2244116be8efbb, type: 3}
+    BaseSize: 114
+    UnlockType: 2
+    RequiredCompletedLevels: 0
+    CoinPrice: 100
+    AllowRimPlacement: 0
+  - ItemId: food_sakura_mochi
+    DisplayName: Sakura Mochi
+    Category: 0
+    Sprite: {fileID: 21300000, guid: cfbb93341787ad64f8d8a0d335ed78ca, type: 3}
+    BaseSize: 118
+    UnlockType: 1
+    RequiredCompletedLevels: 13
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: food_tempura
+    DisplayName: Tempura
+    Category: 0
+    Sprite: {fileID: 21300000, guid: 05a09d372dbb0a044b0b2849be12281a, type: 3}
+    BaseSize: 130
+    UnlockType: 2
+    RequiredCompletedLevels: 0
+    CoinPrice: 140
+    AllowRimPlacement: 0
+  - ItemId: decor_sakura
+    DisplayName: Sakura
+    Category: 1
+    Sprite: {fileID: 21300000, guid: b7273f5989d8f5b4fbe8cdadacff85b2, type: 3}
+    BaseSize: 96
+    UnlockType: 0
+    RequiredCompletedLevels: 0
+    CoinPrice: 0
+    AllowRimPlacement: 1
+  - ItemId: decor_lettuce
+    DisplayName: Fresh Lettuce
+    Category: 1
+    Sprite: {fileID: 21300000, guid: 2cf283d2e6bee6042ad82d24e4c886e7, type: 3}
+    BaseSize: 138
+    UnlockType: 0
+    RequiredCompletedLevels: 0
+    CoinPrice: 0
+    AllowRimPlacement: 0
+  - ItemId: decor_chopsticks
+    DisplayName: Chopsticks
+    Category: 1
+    Sprite: {fileID: 21300000, guid: fd0c451584f27794aaa623f499b39d2c, type: 3}
+    BaseSize: 196
+    UnlockType: 1
+    RequiredCompletedLevels: 5
+    CoinPrice: 0
+    AllowRimPlacement: 1
+  - ItemId: decor_carrot_flower
+    DisplayName: Carrot Flower
+    Category: 1
+    Sprite: {fileID: 21300000, guid: 4d9b71a31b0946147a6cecc5c2eafaa7, type: 3}
+    BaseSize: 92
+    UnlockType: 2
+    RequiredCompletedLevels: 0
+    CoinPrice: 60
+    AllowRimPlacement: 0
+  - ItemId: decor_shoyu_fish
+    DisplayName: Soy Fish
+    Category: 1
+    Sprite: {fileID: 21300000, guid: 0a7dc2b29250da64090753e1f504becd, type: 3}
+    BaseSize: 102
+    UnlockType: 2
+    RequiredCompletedLevels: 0
+    CoinPrice: 90
+    AllowRimPlacement: 0
+  - ItemId: decor_bamboo_leaf
+    DisplayName: Bamboo Leaf
+    Category: 1
+    Sprite: {fileID: 21300000, guid: b6b7b1e8dbe677843ad29615bf01866b, type: 3}
+    BaseSize: 138
+    UnlockType: 1
+    RequiredCompletedLevels: 21
+    CoinPrice: 0
+    AllowRimPlacement: 1
+  - ItemId: decor_mizuhiki_bow
+    DisplayName: Mizuhiki Bow
+    Category: 1
+    Sprite: {fileID: 21300000, guid: b2dbc43b82de841438bb4cf91e35a5f9, type: 3}
+    BaseSize: 128
+    UnlockType: 2
+    RequiredCompletedLevels: 0
+    CoinPrice: 120
+    AllowRimPlacement: 1
+  - ItemId: decor_gold_blossom
+    DisplayName: Gold Blossom
+    Category: 1
+    Sprite: {fileID: 21300000, guid: a4dcde7cc27e6fb49a6e86e8967fb23a, type: 3}
+    BaseSize: 108
+    UnlockType: 1
+    RequiredCompletedLevels: 29
+    CoinPrice: 0
+    AllowRimPlacement: 1
+  StarterLayout:
+  - ItemId: decor_lettuce
+    NormX: 0.2
+    NormY: -0.18
+    RotationDeg: -8
+    Scale: 1.14
+    FlipX: 0
+    SortOrder: 0
+  - ItemId: food_onigiri
+    NormX: -0.22
+    NormY: 0.18
+    RotationDeg: -5
+    Scale: 1.06
+    FlipX: 0
+    SortOrder: 1
+  - ItemId: food_salmon_nigiri
+    NormX: 0.21
+    NormY: 0.2
+    RotationDeg: 6
+    Scale: 1.04
+    FlipX: 0
+    SortOrder: 2
+  - ItemId: food_tamago
+    NormX: -0.02
+    NormY: 0
+    RotationDeg: 0
+    Scale: 1.04
+    FlipX: 0
+    SortOrder: 3
+  - ItemId: food_ebi_shrimp
+    NormX: -0.18
+    NormY: -0.2
+    RotationDeg: 10
+    Scale: 1.02
+    FlipX: 0
+    SortOrder: 4
+  - ItemId: food_maki
+    NormX: 0
+    NormY: 0.26
+    RotationDeg: 0
+    Scale: 0.86
+    FlipX: 0
+    SortOrder: 5
+  - ItemId: food_broccoli
+    NormX: 0.21
+    NormY: -0.08
+    RotationDeg: 10
+    Scale: 0.98
+    FlipX: 0
+    SortOrder: 6
+  - ItemId: decor_sakura
+    NormX: -0.43
+    NormY: 0.43
+    RotationDeg: -14
+    Scale: 0.98
+    FlipX: 0
+    SortOrder: 7
+  - ItemId: decor_sakura
+    NormX: 0.43
+    NormY: 0.43
+    RotationDeg: 18
+    Scale: 0.92
+    FlipX: 0
+    SortOrder: 8

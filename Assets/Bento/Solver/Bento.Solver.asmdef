@@ -1,0 +1,16 @@
+{
+    "name": "Bento.Solver",
+    "rootNamespace": "Bento.Solver",
+    "references": [
+        "Bento.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

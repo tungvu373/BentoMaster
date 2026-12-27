@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4f60f70aeaf0a94594b2e709d9f0b8c, type: 3}
+  m_Name: LevelCatalogConfig
+  m_EditorClassIdentifier: Bento.Runtime::Bento.Runtime.Progression.LevelCatalogConfig
+  Chapters:
+  - ChapterId: ch0_tutorial
+    DisplayName: Tutorial
+    Subtitle: Learn the art of Bento packing
+    ThemeId: ch1_hinoki
+    UnlockRequiredCompletions: 0
+    IsComingSoon: 0
+    LevelJsonAssets:
+    - {fileID: 4900000, guid: 6d5a278644e5b574dbf01a959debfded, type: 3}
+    - {fileID: 4900000, guid: b94a43ec0c8d0df4799fc96f9400208e, type: 3}
+    - {fileID: 4900000, guid: 546199ce82787344691e9b7bd1e833a7, type: 3}
+    - {fileID: 4900000, guid: fac783cc9e6a9d645bc85d347dfc9739, type: 3}
+    - {fileID: 4900000, guid: 959e19ab20971f84cbb3367ffeffa9bd, type: 3}
+  - ChapterId: ch1_hinoki
+    DisplayName: Hinoki
+    Subtitle: Warm Japanese Hinoki wood
+    ThemeId: ch1_hinoki
+    UnlockRequiredCompletions: 5
+    IsComingSoon: 0
+    LevelJsonAssets:
+    - {fileID: 4900000, guid: ceb36f65354dbe641804131b8398d0e5, type: 3}
+    - {fileID: 4900000, guid: 8731de593f532fb4cbfac50dbf9b0eb1, type: 3}
+    - {fileID: 4900000, guid: 0dd6504d90962bd4ba8aa836e901c64e, type: 3}
+    - {fileID: 4900000, guid: b281c836a224edc44b64c7abd5ce47c6, type: 3}
+    - {fileID: 4900000, guid: a21fb7b9258431740a32117fafe29b54, type: 3}
+    - {fileID: 4900000, guid: 1c5ca19a76ca80f499f330ea0a15d215, type: 3}
+    - {fileID: 4900000, guid: 1819b07655f838c4f8673cd654fa6040, type: 3}
+    - {fileID: 4900000, guid: f058c7c3c730a594bae26174e6ed27fe, type: 3}
+  - ChapterId: ch2_sakura
+    DisplayName: Sakura
+    Subtitle: Spring cherry blossom season
+    ThemeId: ch2_sakura
+    UnlockRequiredCompletions: 13
+    IsComingSoon: 0
+    LevelJsonAssets:
+    - {fileID: 4900000, guid: 6f7bbb7891646a649be206851799c145, type: 3}
+    - {fileID: 4900000, guid: 8b07970c880f5b8478d3265487f2d5c8, type: 3}
+    - {fileID: 4900000, guid: 3254b71f1ac3ebd4d8db82bd02798153, type: 3}
+    - {fileID: 4900000, guid: a50839d6a30d950409c1d40f6e33b8df, type: 3}
+    - {fileID: 4900000, guid: 49b2689027b2a574a9efe06a2852d774, type: 3}
+    - {fileID: 4900000, guid: c7d95f256f0f0c540b4871d1edc0428e, type: 3}
+    - {fileID: 4900000, guid: efd04dc85b4876047b6bb040fa6d15f8, type: 3}
+    - {fileID: 4900000, guid: 1ac50853acdc72e41aa3e3aa6d5fd565, type: 3}
+  - ChapterId: ch3_bamboo
+    DisplayName: Bamboo
+    Subtitle: Zen bamboo garden
+    ThemeId: ch3_bamboo
+    UnlockRequiredCompletions: 21
+    IsComingSoon: 0
+    LevelJsonAssets:
+    - {fileID: 4900000, guid: 9a5281f8d4bfcb341ace70abd394bfeb, type: 3}
+    - {fileID: 4900000, guid: 3642bf87fc27b2e4ca4415201f14cba3, type: 3}
+    - {fileID: 4900000, guid: e8a69e60fa5e3584197e0d23eb9b7c39, type: 3}
+    - {fileID: 4900000, guid: ed7a646e1c343bc4ea715dc5087636e0, type: 3}
+    - {fileID: 4900000, guid: f4a9eea072eac6745b2446837be19a6b, type: 3}
+    - {fileID: 4900000, guid: 11bb02f3fb4ad834892f9d0c6745d3e5, type: 3}
+    - {fileID: 4900000, guid: 220cf3b0768d38d4d82c4081ec01d43d, type: 3}
+  - ChapterId: ch4_lacquer
+    DisplayName: Master
+    Subtitle: Royal lacquerware craft
+    ThemeId: ch4_lacquer
+    UnlockRequiredCompletions: 28
+    IsComingSoon: 0
+    LevelJsonAssets:
+    - {fileID: 4900000, guid: 84830d2ca32db5e4f906dedda82dd06c, type: 3}
+    - {fileID: 4900000, guid: 96059ffea7027fe45bd12859cde027fc, type: 3}
+    - {fileID: 4900000, guid: b3965eb04cc459348bc2dec9f5918098, type: 3}
+    - {fileID: 4900000, guid: a495a85e30abcc5439ea0d236dbca6c8, type: 3}
+    - {fileID: 4900000, guid: 658789cc958ad8841a6f5a43605060eb, type: 3}
+    - {fileID: 4900000, guid: 3ceb0e92f177c694fbb6daeae4a9b54c, type: 3}
+    - {fileID: 4900000, guid: d84d6dd2aabe96a45a18f921a32b03a0, type: 3}
+  - ChapterId: ch5_matcha
+    DisplayName: Matcha
+    Subtitle: Kyoto ceramic tea garden
+    ThemeId: ch5_matcha
+    UnlockRequiredCompletions: 0
+    IsComingSoon: 1
+    LevelJsonAssets: []
+  - ChapterId: ch6_kintsugi
+    DisplayName: Kintsugi
+    Subtitle: Midnight gold kintsugi artistry
+    ThemeId: ch6_kintsugi
+    UnlockRequiredCompletions: 0
+    IsComingSoon: 1
+    LevelJsonAssets: []

@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BoardBackground
+    uniqueID: 100002
+    locked: 0
+  - name: BoxFrame
+    uniqueID: 100003
+    locked: 0
+  - name: GhostPreview
+    uniqueID: 100004
+    locked: 0
+  - name: PlacedPieces
+    uniqueID: 100005
+    locked: 0
+  - name: DraggingPiece
+    uniqueID: 100006
+    locked: 0
+  - name: OnPieceUI
+    uniqueID: 100007
+    locked: 0
+  - name: GameplayVFX
+    uniqueID: 100008
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []

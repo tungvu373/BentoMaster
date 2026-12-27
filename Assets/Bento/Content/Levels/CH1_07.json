@@ -1,0 +1,180 @@
+﻿{
+  "schemaVersion": 1,
+  "levelId": "CH1_07",
+  "chapterId": "ch1_hinoki",
+  "orderInChapter": 7,
+  "title": "Hinoki #7",
+  "width": 4,
+  "height": 5,
+  "blockedCells": [
+    [
+      3,
+      4
+    ]
+  ],
+  "isTutorial": false,
+  "tutorialHintText": "",
+  "seed": 17001,
+  "difficultyScore": 65,
+  "solutionCountCapped": 2,
+  "pieces": [
+    {
+      "pieceId": 1,
+      "skin": "Tamago",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 2,
+      "skin": "Seaweed",
+      "initialTrayRotation": 3,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 3,
+      "skin": "Mochi",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "pieceId": 4,
+      "skin": "Rice",
+      "initialTrayRotation": 2,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "pieceId": 5,
+      "skin": "Salmon",
+      "initialTrayRotation": 1,
+      "isLocked": false,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "witness": [
+    {
+      "pieceId": 1,
+      "origin": [
+        0,
+        3
+      ],
+      "rotation": 3
+    },
+    {
+      "pieceId": 2,
+      "origin": [
+        1,
+        2
+      ],
+      "rotation": 1
+    },
+    {
+      "pieceId": 3,
+      "origin": [
+        3,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "pieceId": 4,
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 1
+    },
+    {
+      "pieceId": 5,
+      "origin": [
+        1,
+        0
+      ],
+      "rotation": 0
+    }
+  ]
+}
